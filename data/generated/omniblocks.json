@@ -1,0 +1,61 @@
+{
+  "extensions": [
+    {
+      "slug": "https://omniblocks.org/extensions/derpygamer2142/GPUsb3.js",
+      "id": "gpusb3",
+      "name": "GPU.sb3",
+      "description": "Use WebGPU compute shaders to accelerate your projects.",
+      "image": "https://omniblocks.org/extensions/images/derpygamer2142/GPUsb3.svg",
+      "by": [
+        "derpygamer2142"
+      ],
+      "tag": [
+        "omniblocks"
+      ],
+      "icon": "https://gaiawindwave90.github.io/extensions/img/icons/omniblocks.png"
+    },
+    {
+      "slug": "https://omniblocks.org/extensions/8to16/CTDB.js",
+      "id": "ampctdbapi",
+      "name": "Worldwide Database",
+      "description": "Set and receive worldwide cloud values.",
+      "image": "https://omniblocks.org/extensions/images/8to16/CTDB.svg",
+      "by": [
+        "AmpElectrecuted",
+        "KV storage provided by Cloudflare"
+      ],
+      "tag": [
+        "omniblocks"
+      ],
+      "icon": "https://gaiawindwave90.github.io/extensions/img/icons/omniblocks.png"
+    },
+    {
+      "slug": "https://omniblocks.org/extensions/CST1229/3d.js",
+      "id": "cst12293d",
+      "name": "CST 3D",
+      "description": "Bring your sprites into the third dimension.",
+      "image": "https://omniblocks.org/extensions/undefined",
+      "by": [
+        "CST1229"
+      ],
+      "tag": [
+        "omniblocks"
+      ],
+      "icon": "https://gaiawindwave90.github.io/extensions/img/icons/omniblocks.png"
+    },
+    {
+      "slug": "https://omniblocks.org/extensions/therad7cal/SMM2.js",
+      "id": "marioapi",
+      "name": "Super Mario Maker 2 Blocks",
+      "description": "Interact with the Super Mario Maker 2 API. Not affiliated with Nintendo.",
+      "image": "https://omniblocks.org/extensions/images/therad7cal/SMM2.svg",
+      "by": [
+        "Radical"
+      ],
+      "tag": [
+        "omniblocks"
+      ],
+      "icon": "https://gaiawindwave90.github.io/extensions/img/icons/omniblocks.png"
+    }
+  ]
+}

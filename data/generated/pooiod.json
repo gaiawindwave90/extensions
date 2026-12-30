@@ -1,0 +1,410 @@
+{
+  "extensions": [
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/Ace/dev.js",
+      "id": "Ace",
+      "name": "Ace",
+      "description": "Create and manipulate an instance of the Ace code editor.",
+      "image": "https://p7scratchextensions.pages.dev/ext/Ace/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/BasicTTS/main.js",
+      "id": "BasicTTS",
+      "name": "BasicTTS",
+      "description": "Make your project read text out loud",
+      "image": "https://p7scratchextensions.pages.dev/ext/BasicTTS/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/CloneData/main.js",
+      "id": "CloneData",
+      "name": "CloneData",
+      "description": "Track and control clones.",
+      "image": "https://p7scratchextensions.pages.dev/ext/CloneData/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/Console/main.js",
+      "id": "Console",
+      "name": "Console",
+      "description": "An easy to use console system.",
+      "image": "https://p7scratchextensions.pages.dev/ext/Console/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/Dictation/main.js",
+      "id": "Dictation",
+      "name": "Dictation",
+      "description": "Convert your voice into text.",
+      "image": "https://p7scratchextensions.pages.dev/ext/Dictation/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/ElementalImages/main.js",
+      "id": "ElementalImages",
+      "name": "ElementalImages",
+      "description": "Manage images as elements in scratch",
+      "image": "https://p7scratchextensions.pages.dev/ext/ElementalImages/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/FilePile/main.js",
+      "id": "FilePile",
+      "name": "FilePile",
+      "description": "Easy file sharing and distribution extension using MQTT.",
+      "image": "https://p7scratchextensions.pages.dev/ext/FilePile/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/HTMLcanvas/dev.js",
+      "id": "HTMLcanvas",
+      "name": "HTMLcanvas",
+      "description": "Use HTML and CSS to make projects with complex visual interfaces.",
+      "image": "https://p7scratchextensions.pages.dev/ext/HTMLcanvas/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/JSParser/main.js",
+      "id": "JSParser",
+      "name": "JSParser",
+      "description": "An extension for managing a sandboxed JavaScript instance.",
+      "image": "https://p7scratchextensions.pages.dev/ext/JSParser/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/KoboldAI/main.js",
+      "id": "KoboldAI",
+      "name": "KoboldAI",
+      "description": "Generate text and images for free with the power of The Horde",
+      "image": "https://p7scratchextensions.pages.dev/ext/KoboldAI/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/LocalAI/main.js",
+      "id": "LocalAI",
+      "name": "LocalAI",
+      "description": "Run your local text AI right in scratch.",
+      "image": "https://p7scratchextensions.pages.dev/ext/LocalAI/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/LoaderX/main.js",
+      "id": "LoaderX",
+      "name": "LoaderX",
+      "description": "Slightly more advanced ScratchX extension support",
+      "image": "https://p7scratchextensions.pages.dev/ext/LoaderX/cover.png",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/ProjectParser/main.js",
+      "id": "ProjectParser",
+      "name": "ProjectParser",
+      "description": "Load and parse Scratch3 projects",
+      "image": "https://p7scratchextensions.pages.dev/ext/ProjectParser/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/Puter/main.js",
+      "id": "Puter",
+      "name": "Puter",
+      "description": "Cloud services from puter.com",
+      "image": "https://p7scratchextensions.pages.dev/ext/Puter/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/QuickSkins/main.js",
+      "id": "QuickSkins",
+      "name": "QuickSkins",
+      "description": "A simple extension to render images from data uris super quickly",
+      "image": "https://p7scratchextensions.pages.dev/ext/QuickSkins/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/RaccFacts/main.js",
+      "id": "RaccFacts",
+      "name": "RaccFacts",
+      "description": "Random racoon extension because why not",
+      "image": "https://p7scratchextensions.pages.dev/ext/RaccFacts/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/Sam/main.js",
+      "id": "Sam",
+      "name": "Sam",
+      "description": "Generate speech from text using better sam (imrane03.github.io/better-sam)",
+      "image": "https://p7scratchextensions.pages.dev/ext/Sam/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/ScratchBlocks/main.js",
+      "id": "ScratchBlocks",
+      "name": "ScratchBlocks",
+      "description": "Make Scratch blocks in scratch",
+      "image": "https://p7scratchextensions.pages.dev/ext/ScratchBlocks/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/ScrollUtilities/main.js",
+      "id": "ScrollUtilities",
+      "name": "ScrollUtilities",
+      "description": "Detect user scrolling on the page",
+      "image": "https://p7scratchextensions.pages.dev/ext/ScrollUtilities/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/SimpleGPT3/main.js",
+      "id": "SimpleGPT3",
+      "name": "SimpleGPT3",
+      "description": "A simple extension to interact with GPT3",
+      "image": "https://p7scratchextensions.pages.dev/ext/SimpleGPT3/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/SuperStorage/main.js",
+      "id": "SuperStorage",
+      "name": "SuperStorage",
+      "description": "Store and retrieve data locally on device, or remotely on a server.",
+      "image": "https://p7scratchextensions.pages.dev/ext/SuperStorage/cover.png",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/HandPos/main.js",
+      "id": "HandPos",
+      "name": "Hand Positions",
+      "description": "Hand tracking in scratch",
+      "image": "https://p7scratchextensions.pages.dev/ext/HandPos/cover.svg",
+      "by": [
+        "champierre"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/Zdog/main.js",
+      "id": "Zdog",
+      "name": "Zdog",
+      "description": "A Round, flat pseudo-3D engine. Based on zzz.dog",
+      "image": "https://p7scratchextensions.pages.dev/ext/Zdog/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/PageOpener/main.js",
+      "id": "PageOpener",
+      "name": "Page Opener",
+      "description": "A simple extension to open websites.",
+      "image": "https://p7scratchextensions.pages.dev/ext/PageOpener/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/VideoSharing/main.js",
+      "id": "VideoSharing",
+      "name": "Video Sharing",
+      "description": "Share your screen or camera on your project as a data-uri.",
+      "image": "https://p7scratchextensions.pages.dev/ext/VideoSharing/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/BoxedPhysics/main.js",
+      "id": "BoxedPhysics",
+      "name": "Boxed Physics",
+      "description": "An implementation the Box2D physics engine with support for joints, springs, sliders, and more.",
+      "image": "https://p7scratchextensions.pages.dev/ext/BoxedPhysics/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/Fetch/main.js",
+      "id": "Fetch",
+      "name": "Fetch",
+      "description": "Make requests to the internet.",
+      "image": "https://p7scratchextensions.pages.dev/ext/Fetch/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/ListsPlus/main.js",
+      "id": "ListsPlus",
+      "name": "Lists Plus",
+      "description": "A simple extension to create lists within lists, and place them in variables.",
+      "image": "https://p7scratchextensions.pages.dev/ext/ListsPlus/cover.svg",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://p7scratchextensions.pages.dev/ext/WindowHasher/main.js",
+      "id": "WindowHasher",
+      "name": "Window Hasher",
+      "description": "Interact with URL hash. (The part of the URL after a hashtag).",
+      "image": "https://p7scratchextensions.pages.dev/ext/WindowHasher/cover.png",
+      "by": [
+        "pooiod7"
+      ],
+      "tag": [
+        "pooiod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    }
+  ]
+}

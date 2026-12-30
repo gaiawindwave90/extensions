@@ -1,0 +1,184 @@
+{
+  "extensions": [
+    {
+      "slug": "https://extensions.nitrobolt.org/Comments.js",
+      "id": "comments",
+      "name": "Comments",
+      "description": "Organize and label your code.",
+      "image": "https://extensions.nitrobolt.org/images/Comments.svg",
+      "by": [],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/ddededodediamante/Vectors.js",
+      "id": "ddeVectors",
+      "name": "Vectors",
+      "description": "Manipulate vectors with common math operations.",
+      "image": "https://extensions.nitrobolt.org/images/ddededodediamante/Vectors.svg",
+      "by": [
+        "ddededodediamante"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/CubesterYT/Lambda.js",
+      "id": "cubesterLambda",
+      "name": "Lambda",
+      "description": "Make and use anonymous scripts.",
+      "image": "https://extensions.nitrobolt.org/images/CubesterYT/Lambda.svg",
+      "by": [
+        "CubesterYT"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/ddededodediamante/Sprites.js",
+      "id": "ddeSprites",
+      "name": "Sprites",
+      "description": "Control and modify the project's sprites.",
+      "image": "https://extensions.nitrobolt.org/images/ddededodediamante/Sprites.svg",
+      "by": [
+        "ddededodediamante"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/Comments.js",
+      "id": "comments",
+      "name": "Comments",
+      "description": "Organize and label your code.",
+      "image": "https://extensions.nitrobolt.org/images/Comments.svg",
+      "by": [],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/Xeltalliv/clippingblending.js",
+      "id": "xeltallivclipblend",
+      "name": "Clipping & Blending",
+      "description": "Clipping outside of a specified rectangular area and different color blending modes.",
+      "image": "https://extensions.nitrobolt.org/images/Xeltalliv/clippingblending.svg",
+      "by": [
+        "Vadik1"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/obviousAlexC/penPlus.js",
+      "id": "penP",
+      "name": "Pen Plus V7",
+      "description": "Advanced rendering capabilities.",
+      "image": "https://extensions.nitrobolt.org/images/obviousAlexC/penPlus.svg",
+      "by": [
+        "ObviousAlexC",
+        "Pen-Group"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/JeremyGamer13/tween.js",
+      "id": "jeremygamerTweening",
+      "name": "Tween",
+      "description": "Easing methods for smooth animations.",
+      "image": "https://extensions.nitrobolt.org/images/JeremyGamer13/tween.svg",
+      "by": [
+        "JeremyGamer13",
+        "Fath11"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/CubesterYT/RichPresence.js",
+      "id": "cubesterRichPresence",
+      "name": "Rich Presence",
+      "description": "Adds rich presence support to your project.",
+      "image": "https://extensions.nitrobolt.org/images/CubesterYT/RichPresence.svg",
+      "by": [
+        "CubesterYT"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/Aness6040/Translation.js",
+      "id": "anessi18n",
+      "name": "Translation (i18n)",
+      "description": "Translate texts with i18n.",
+      "image": "https://extensions.nitrobolt.org/images/Aness6040/Translation.svg",
+      "by": [
+        "Aness6040"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/NishiOwO/libxmp.js",
+      "id": "nishiowoLibxmp",
+      "name": "Libxmp",
+      "description": "Play tracker modules using Libxmp.",
+      "image": "https://extensions.nitrobolt.org/images/NishiOwO/libxmp.svg",
+      "by": [
+        "NishiOwO"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/NishiOwO/ode.js",
+      "id": "nishiowoOde",
+      "name": "ODE",
+      "description": "3D physics using ODE.",
+      "image": "https://extensions.nitrobolt.org/images/NishiOwO/ode.svg",
+      "by": [
+        "NishiOwO"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.nitrobolt.org/NishiOwO/turbosynth.js",
+      "id": "nishiowoTurboSynth",
+      "name": "TurboSynth",
+      "description": "Synthesizer that uses TurboSynth.",
+      "image": "https://extensions.nitrobolt.org/images/NishiOwO/turbosynth.svg",
+      "by": [
+        "NishiOwO"
+      ],
+      "tag": [
+        "nitrobolt"
+      ],
+      "icon": "https://extensions.nitrobolt.org/favicon.ico"
+    }
+  ]
+}

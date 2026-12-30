@@ -1,0 +1,88 @@
+{
+  "extensions": [
+    {
+      "slug": "https://greedyallay.github.io/extensions/resources/extensions/html.js",
+      "id": "html",
+      "name": "HTML",
+      "description": "Barebones HTML extension that allows easy integration and creation of HTML elements!",
+      "image": "https://greedyallay.github.io/extensions/resources/html.png",
+      "by": [
+        "Axolay"
+      ],
+      "tag": [
+        "axolay"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://greedyallay.github.io/extensions/resources/extensions/tiles.js",
+      "id": "tiles",
+      "name": "Tiles",
+      "description": "Easy way of rendering tiles inside of your project, e.g. for a gallery or level browser!",
+      "image": "https://greedyallay.github.io/extensions/resources/tiles.png",
+      "by": [
+        "Axolay"
+      ],
+      "tag": [
+        "axolay"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://greedyallay.github.io/extensions/resources/extensions/controls.js",
+      "id": "controls",
+      "name": "On-screen Controls",
+      "description": "Control your projects with multitouch without a hassle!",
+      "image": "https://greedyallay.github.io/extensions/resources/controls.png",
+      "by": [
+        "Axolay"
+      ],
+      "tag": [
+        "axolay"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://greedyallay.github.io/extensions/resources/extensions/console.js",
+      "id": "console",
+      "name": "Simple Console",
+      "description": "Very simple extension to render text for consoles inside of your project. Comes with an improved ask block!",
+      "image": "https://greedyallay.github.io/extensions/resources/console.png",
+      "by": [
+        "Axolay"
+      ],
+      "tag": [
+        "axolay"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://greedyallay.github.io/extensions/resources/extensions/ollama.js",
+      "id": "ollama",
+      "name": "Ollama",
+      "description": "Connect to your local Ollama server or an API through Scratch!",
+      "image": "https://greedyallay.github.io/extensions/resources/ollama.png",
+      "by": [
+        "Axolay"
+      ],
+      "tag": [
+        "axolay"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    },
+    {
+      "slug": "https://greedyallay.github.io/extensions/resources/extensions/hashing.js",
+      "id": "hashing",
+      "name": "Simple Hashing",
+      "description": "A single block that lets you hash passwords on your client!",
+      "image": "https://greedyallay.github.io/extensions/resources/hashing.png",
+      "by": [
+        "Axolay"
+      ],
+      "tag": [
+        "axolay"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
+    }
+  ]
+}

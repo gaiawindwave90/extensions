@@ -1,0 +1,55 @@
+body {
+    margin: 20px;
+}
+
+#library {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.card .author {
+font-size: 0.7em;
+color: #333333;
+font-style: italic;
+}
+
+.card .description {
+font-size: 0.8em;
+}
+
+.card h3 {
+font-weight: bolder;
+text-transform: capitalize;
+text-decoration: underline;
+color: #274fc6;
+}
+
+.card button {
+border: 2px solid black;
+border-radius: 6px;
+color: #eeeeee;
+font-weight: bold;
+font-size: 1.2em;
+width: 70%;
+background-color: #3366ff;
+cursor: pointer;
+}
+
+.card {
+border: 5px solid #111111;
+margin: 4px;
+padding: 8px;
+overflow: hidden;
+background-color: #BABABA;
+width: 80%;
+text-align: center;
+color: #111111;
+line-height: 1em;
+}
+
+.source {
+    color: #333;
+    font-size: 12px;
+    text-transform: capitalize;
+}

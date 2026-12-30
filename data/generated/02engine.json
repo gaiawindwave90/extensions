@@ -1,0 +1,767 @@
+{
+  "extensions": [
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/kylin.js",
+      "id": "kylin",
+      "name": "kylin",
+      "description": "Kylin is the first-ever obfuscator for Scratch (Turbowarp) that enables you to encrypt your project, preventing it from being stolen or hacked.",
+      "image": "https://extensions.02engine.02studio.xyz/image/kylin.png",
+      "by": [
+        "FurryR"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/babylon3d.js",
+      "id": "babylon3d",
+      "name": "Babylon3D",
+      "description": "Build 3D scenes, load models, and control lighting, animation and physics with Babylon.js blocks.",
+      "image": "https://extensions.02engine.02studio.xyz/image/babylon3d.png",
+      "by": [
+        "PPN-design"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/tensorflow.js",
+      "id": "tensorflow",
+      "name": "TensorFlow",
+      "description": "Scratch neural networks engine.Based on tensorflowjs.",
+      "image": "https://extensions.02engine.02studio.xyz/image/tensorflow.png",
+      "by": [
+        "PPN-design"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/transformers.js",
+      "id": "huggingfacetransformers",
+      "name": "Hugging Face Transformers",
+      "description": "Run Hugging Face Transformers.js models in TurboWarp with configurable tasks, devices, and dtypes.",
+      "image": "https://extensions.02engine.02studio.xyz/image/transformers.svg",
+      "by": [
+        "0.2Studio"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/spinepro.js",
+      "id": "spinePro",
+      "name": "SpinePro",
+      "description": "Use Spine skeletal animation in Scratch projects.",
+      "image": "https://extensions.02engine.02studio.xyz/image/spinepro.svg",
+      "by": [
+        "PPN-design"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/ShangCloud.js",
+      "id": "ShangCloud",
+      "name": "ShangCloud",
+      "description": "ShangCloud SDK for Scratch",
+      "image": "https://extensions.02engine.02studio.xyz/image/shangcloud.png",
+      "by": [
+        "Yearnstudio"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/cybertoolbox.js",
+      "id": "toolbox",
+      "name": "Cybertoolbox",
+      "description": "Put a bunch of things together!",
+      "image": "https://extensions.02engine.02studio.xyz/image/toolbox.png",
+      "by": [
+        "Cyberexplorer"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/小金鱼的屏蔽词.js",
+      "id": "小金鱼的屏蔽词",
+      "name": "小金鱼的屏蔽词",
+      "description": "小金鱼编写的屏蔽词扩展，可以应用于聊天软件中。",
+      "image": "https://extensions.02engine.02studio.xyz/image/小金鱼的屏蔽词.png",
+      "by": [
+        "小金鱼"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/本地数据库.js",
+      "id": "本地数据库",
+      "name": "本地数据库",
+      "description": "更好地将数据储存在本地，与[本地储存]扩展不冲突。（即可储存同名数据而不冲突）",
+      "image": "https://extensions.02engine.02studio.xyz/image/本地数据库.jpg",
+      "by": [
+        "zekkei"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/kmsBlur.js",
+      "id": "kmsBlur",
+      "name": "𝙆𝙢𝙨 𝘽𝙡𝙪𝙧",
+      "description": "使角色迅速模糊.",
+      "image": "https://extensions.02engine.02studio.xyz/image/kmsBlur.png",
+      "by": [
+        "Kimos"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/补间 Plus.js",
+      "id": "kmsTween",
+      "name": "补间 Plus",
+      "description": "计算三次贝塞尔曲线的动画进度和时间，需要一定的Css基础。",
+      "image": "https://extensions.02engine.02studio.xyz/image/补间 Plus.png",
+      "by": [
+        "孔明"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/msj的工具箱.js",
+      "id": "msj的工具箱",
+      "name": "msj的工具箱",
+      "description": "包含和网络、文件处理、文件下载和计算有关的实用工具，但还在测试阶段",
+      "image": "https://extensions.02engine.02studio.xyz/image/msj的工具箱.png",
+      "by": [
+        "玩MC的Sc俊杰"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/MoistsTechnology.js",
+      "id": "MoistsTechnology",
+      "name": "MoistsTechnology",
+      "description": "一个由汐.mec开发的千奇百怪工具箱",
+      "image": "https://extensions.02engine.02studio.xyz/image/MoistsTechnology.png",
+      "by": [
+        "汐.mec"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/texturefix.js",
+      "id": "texturefix",
+      "name": "纹理画布",
+      "description": "在独立于画笔的画布上更便携地进行图像绘制",
+      "image": "https://extensions.02engine.02studio.xyz/image/texturefix.png",
+      "by": [
+        "Xbodw"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/oaa.js",
+      "id": "objectArray",
+      "name": "数组和对象",
+      "description": "更完整的JSON对象/数组功能",
+      "image": "https://extensions.02engine.02studio.xyz/image/test.png",
+      "by": [
+        "Xbodw"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/更好的浏览器扩展.js",
+      "id": "更好的浏览器扩展",
+      "name": "更好的浏览器扩展",
+      "description": "让你的舞台可以显示更多的iframe",
+      "image": "https://extensions.02engine.02studio.xyz/image/更好的浏览器扩展.jpg",
+      "by": [
+        "是zx34呀"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/方向猫扩展.js",
+      "id": "方向猫扩展",
+      "name": "方向猫扩展",
+      "description": "(●ˇ∀ˇ●)~ 显示上下左右移动端辅助按钮",
+      "image": "https://extensions.02engine.02studio.xyz/image/方向猫扩展.png",
+      "by": [
+        "10000why"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/安卓adb工具.js",
+      "id": "安卓adb工具",
+      "name": "安卓adb工具",
+      "description": "本扩展可以在你的作品里添加一些安卓功能",
+      "image": "https://extensions.02engine.02studio.xyz/image/安卓adb工具.jpg",
+      "by": [
+        "青柠工作室"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/一万的框选框.js",
+      "id": "一万的框选框",
+      "name": "一万的框选框",
+      "description": "实现在舞台上框选角色并经行侦测。",
+      "image": "https://extensions.02engine.02studio.xyz/image/一万的框选框.png",
+      "by": [
+        "10000why"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/贝塞尔曲线.js",
+      "id": "bezierCurve",
+      "name": "贝塞尔曲线",
+      "description": "生成贝塞尔曲线，支持控制点设置，计算曲线上任意点的坐标和切线角度。",
+      "image": "https://extensions.02engine.02studio.xyz/image/bezier-curve.png",
+      "by": [
+        "空明2403"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/wrapper.global.js",
+      "id": "extensionWrapper",
+      "name": "Extension Wrapper",
+      "description": "在Turbowarp中加载CCW扩展的前置扩展",
+      "image": "https://extensions.02engine.02studio.xyz/image/ccw.svg",
+      "by": [
+        "Xbodwf",
+        "FurryR"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/textToURL.js",
+      "id": "textToURL",
+      "name": "文字转URL",
+      "description": "将文字转换为可显示的URL",
+      "image": "https://extensions.02engine.02studio.xyz/image/textToURL.png",
+      "by": [
+        "Turboratch"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/作品锁.js",
+      "id": "projectLocking",
+      "name": "作品锁",
+      "description": "让你的项目更加安全。",
+      "image": "https://extensions.02engine.02studio.xyz/image/projectLocking.png",
+      "by": [
+        "朱元翔",
+        "YL_YOLO",
+        "10000why"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/3d-basicrt.js",
+      "id": "3d-basicrt",
+      "name": "3d-basicrt",
+      "description": "喵，这是一个简单易上手的3D扩展，快来试试吧！",
+      "image": "https://extensions.02engine.02studio.xyz/image/3d-basicrt.png",
+      "by": [
+        "果汁的梦"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/音频可视化扩展.js",
+      "id": "音频可视化",
+      "name": "音频可视化",
+      "description": "让音频有了形状",
+      "image": "https://extensions.02engine.02studio.xyz/image/音频可视化扩展.png",
+      "by": [
+        "YL_YOLO"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/GmyOS.js",
+      "id": "GmyOS",
+      "name": "GmyOS",
+      "description": "GmyOS 是一个复古 DOS 风格的 Scratch 扩展，能打开可拖动终端窗口，支持命令行、虚拟文件系统和简易汇编指令。",
+      "image": "https://extensions.02engine.02studio.xyz/image/GmyOS.png",
+      "by": [
+        "Gmy"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/简_艺术字.js",
+      "id": "简_艺术字",
+      "name": "简_艺术字",
+      "description": "简单的艺术字显示扩展",
+      "image": "https://extensions.02engine.02studio.xyz/image/简_艺术字.png",
+      "by": [
+        "YL_YOLO"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/移动端按键映射.js",
+      "id": "移动端按键映射",
+      "name": "移动端按键映射",
+      "description": "Advanced touch blocks and joystick with key simulation (触屏块加摇杆并且可实现按键模拟)",
+      "image": "https://extensions.02engine.02studio.xyz/image/移动端按键映射.png",
+      "by": [
+        "YL_YOLO"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/SF文件系统.js",
+      "id": "SF文件系统",
+      "name": "SF文件系统",
+      "description": "让数据有了形状",
+      "image": "https://extensions.02engine.02studio.xyz/image/SF文件系统.png",
+      "by": [
+        "Starfall Twilight"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/简·HTML.js",
+      "id": "简·HTML",
+      "name": "简·HTML",
+      "description": "一款强大的HTML构建拓展（建议与“内嵌框架”搭配使用）",
+      "image": "https://extensions.02engine.02studio.xyz/image/简·HTML.png",
+      "by": [
+        "Starfall Twilight"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/简易3D.js",
+      "id": "简易3D",
+      "name": "简易3D",
+      "description": "轻松制作适用于GPU加速的3D项目",
+      "image": "https://extensions.02engine.02studio.xyz/image/简易3D.png",
+      "by": [
+        "Starfall Twilight（汉化）",
+        "Vadik1"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/全局提示.js",
+      "id": "全局提示",
+      "name": "全局提示",
+      "description": "信息全掌握",
+      "image": "https://extensions.02engine.02studio.xyz/image/全局提示.png",
+      "by": [
+        "Starfall Twilight"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/微CSV.js",
+      "id": "微CSV",
+      "name": "微CSV",
+      "description": "轻表格 轻数据 轻管理",
+      "image": "https://extensions.02engine.02studio.xyz/image/微CSV.png",
+      "by": [
+        "Starfall Twilight"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/星级评分.js",
+      "id": "星级评分",
+      "name": "星级评分",
+      "description": "快捷获取用户评价",
+      "image": "https://extensions.02engine.02studio.xyz/image/星级评分.png",
+      "by": [
+        "Starfall Twilight"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/字符串处理.js",
+      "id": "字符串处理",
+      "name": "字符串处理",
+      "description": "一些快捷的字符串处理积木",
+      "image": "https://extensions.02engine.02studio.xyz/image/字符串处理.png",
+      "by": [
+        "Starfall Twilight"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/网页嗅探器.js",
+      "id": "网页嗅探器",
+      "name": "网页嗅探器",
+      "description": "让你轻松获取到网页上的内容，只要是能获取到的，都能下！",
+      "image": "https://extensions.02engine.02studio.xyz/image/网页嗅探器.png",
+      "by": [
+        "F_code"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/hermiteCurve.js",
+      "id": "hermiteCurve",
+      "name": "hermite曲线",
+      "description": "保证定点定速度的自定义曲线。",
+      "image": "https://extensions.02engine.02studio.xyz/image/hermiteCurve.png",
+      "by": [
+        "空明2403"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/markdown.js",
+      "id": "WitCatMarkDown",
+      "name": "WitCat MarkDown",
+      "description": "Render Markdown content with custom syntax, tables, code highlighting, and interactive triggers.",
+      "image": "https://extensions.02engine.02studio.xyz/image/markdown.svg",
+      "by": [
+        "白猫",
+        "yuan"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/拼音转文字.js",
+      "id": "拼音转文字",
+      "name": "拼音转文字",
+      "description": "将拼音转换为汉字。",
+      "image": "https://extensions.02engine.02studio.xyz/image/拼音转文字.png",
+      "by": [
+        "Uonsan"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/github面板.js",
+      "id": "github面板",
+      "name": "github面板",
+      "description": "github面板。",
+      "image": "https://extensions.02engine.02studio.xyz/image/GitHub面板.jpg",
+      "by": [
+        "yuan"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/让变量列表换行.js",
+      "id": "让变量列表换行",
+      "name": "让变量列表换行",
+      "description": "让变量列表换行的工具",
+      "image": "https://extensions.02engine.02studio.xyz/image/让变量列表换行.jpg",
+      "by": [
+        "yuan"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/寻路.js",
+      "id": "寻路",
+      "name": "寻路",
+      "description": "一个高性能的寻路扩展",
+      "image": "https://extensions.02engine.02studio.xyz/image/寻路.svg",
+      "by": [
+        "Arkos(使兼容)",
+        "朱元翔"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/musicplus.js",
+      "id": "musicplus",
+      "name": "音乐 +",
+      "description": "升级版音乐扩展",
+      "image": "https://extensions.02engine.02studio.xyz/image/musicplus.png",
+      "by": [
+        "ChessBrainIsNotHuman"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/调试器.js",
+      "id": "DebuggerExtensionTS",
+      "name": "调试器",
+      "description": "调试器",
+      "image": "https://extensions.02engine.02studio.xyz/image/调试器.png",
+      "by": [
+        "TheShovle",
+        "yuan"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/panel.js",
+      "id": "settingspanel",
+      "name": "panel",
+      "description": "panel",
+      "image": "https://extensions.02engine.02studio.xyz/image/panel.svg",
+      "by": [
+        "yuan"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/mdui.js",
+      "id": "mdui",
+      "name": "mdui弹窗",
+      "description": "A dialog and snackbar extension based on mdui for building interactive UI in projects.",
+      "image": "https://extensions.02engine.02studio.xyz/image/mdui.jpeg",
+      "by": [
+        "不想上学"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/cbeg.js",
+      "id": "cbeg",
+      "name": "CB Extension Gallery",
+      "description": "A lightweight tool to build Scratch extensions and open the CB Extension Gallery.",
+      "image": "https://extensions.02engine.02studio.xyz/image/cbeg.png",
+      "by": [
+        "ChessBrainIsNotHuman"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/feishu.js",
+      "id": "feishu",
+      "name": "飞书",
+      "description": "更好的WebHook",
+      "image": "https://extensions.02engine.02studio.xyz/image/FlyBook.png",
+      "by": [
+        "Maxkore"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/backgroundremoverpanel.js",
+      "id": "backgroundremoverpanel",
+      "name": "去背景",
+      "description": "去背景",
+      "image": "https://extensions.02engine.02studio.xyz/image/backgroundremoverpanel.png",
+      "by": [
+        "yuan"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/更好的画板.js",
+      "id": "更好的画板",
+      "name": "更好的画板",
+      "description": "更好的画板",
+      "image": "https://extensions.02engine.02studio.xyz/image/更好的画板.png",
+      "by": [
+        "yuan"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/pythonRunner.js",
+      "id": "pythonRunner",
+      "name": "Python 运行器",
+      "description": "Run Python code in Scratch using Pyodide. Supports code execution, expression evaluation, and output capture.",
+      "image": "https://extensions.02engine.02studio.xyz/image/pythonRunner.svg",
+      "by": [
+        "4uYS"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/yunmo-netease-music.js",
+      "id": "InkNeteaseCloudMusic",
+      "name": "Yunmo's NetEase Music",
+      "description": "NetEase Cloud Music covers, lyrics, audio and MVs as Scratch blocks. 4 switchable API sources; cover URL algorithm runs fully offline.",
+      "image": "https://extensions.02engine.02studio.xyz/image/yunmo-netease-music.png",
+      "by": [
+        "Redred"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/Hello-world-s-Internet.js",
+      "id": "Hello-world-s-Internet",
+      "name": "Hello-world的互联网",
+      "description": "This is an extension that can be used to determine the current network environment. It uses IP.SB for detection and is fast and efficient.",
+      "image": "https://extensions.02engine.02studio.xyz/image/Hello-world-s-Internet.png",
+      "by": [
+        "Hello-world"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    },
+    {
+      "slug": "https://extensions.02engine.02studio.xyz/extension/ink-render-blur.js",
+      "id": "inkRenderBlur",
+      "name": "Ink Render Blur",
+      "description": "Blur in 02engine/scratch/turbowarp",
+      "image": "https://extensions.02engine.02studio.xyz/image/ink-render-blur.png",
+      "by": [
+        "Redred"
+      ],
+      "tag": [
+        "ztengines"
+      ],
+      "icon": "https://editor.02engine.org/favicon.ico"
+    }
+  ]
+}

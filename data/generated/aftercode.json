@@ -1,0 +1,229 @@
+{
+  "extensions": [
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/ezx6t/sibuext.js",
+      "id": "asyncawait",
+      "name": "Async Await",
+      "description": "Async Await Extension for Scratch",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/undefined",
+      "by": [
+        "ezx6t"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/_kitty-the-cat_/motion-sensor.js",
+      "id": "motionsensor",
+      "name": "Motion Sensor",
+      "description": "Motion Sensor Extension for Scratch",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/_kitty-the-cat_/motion-sensor.png",
+      "by": [
+        "_Kitty-the-cat_"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/katboizz/Vector-pen.js",
+      "id": "VPen",
+      "name": "Vector Pen",
+      "description": "Draws a Vector Pen on the stage, thank Koji Yokokawa for the code Vector pen and original code Xcratch.",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/katboizz/Vector-pen.png",
+      "by": [
+        "katboizz"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/cunken/complex-math.js",
+      "id": "hyperspacemath",
+      "name": "Complex number v3",
+      "description": "Extension for complex numbers and quaternions",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/cunken/complex-math.png",
+      "by": [
+        "Cunken"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/katboizz/Bytebeat-player.js",
+      "id": "advancedAudioWorklet",
+      "name": "Bytebeat player",
+      "description": "Play, edit, and read songs from any Bytebeat composer song",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/katboizz/Bytebeat-player.svg",
+      "by": [
+        "katboizz"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/katboizz/Extension-builder.js",
+      "id": "extensioneditorjs",
+      "name": "ExtAxle",
+      "description": "Build and dynamically load JavaScript extensions into Scratch/TurboWarp visually.",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/katboizz/Extension-builder.svg",
+      "by": [
+        "katboizz"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/katboizz/javascript.js",
+      "id": "javascript",
+      "name": "javascript v2",
+      "description": "javascript code editor and runner for scratch",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/katboizz/javascript.svg",
+      "by": [
+        "katboizz"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/katboizz/Visualizer.js",
+      "id": "Visualizer",
+      "name": "Visualizer plus",
+      "description": "A real, optimized audio visualizer showing on your project + WebGL Shader Editor.",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/katboizz/Visualizer.svg",
+      "by": [
+        "katboizz",
+        "StudioDANV"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/katboizz/Extra-effects.js",
+      "id": "ExtraEffects",
+      "name": "Extra Effects",
+      "description": "Advanced shader effects extension for scratch, big thanks to ObviousAlexC for system shaders for this extension",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/katboizz/Extra-effects.svg",
+      "by": [
+        "katboizz"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/katboizz/DOM-tools.js",
+      "id": "DOMplugin",
+      "name": "DOM plugin v4",
+      "description": "Customize DOM element in your project",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/katboizz/DOM-tools.svg",
+      "by": [
+        "katboizz"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/obviousAlexC/shader.js",
+      "id": "OACShaded",
+      "name": "Shader",
+      "description": "Custom shaders for the scratch stage (Incompatible with Extra effects)",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/obviousAlexC/shader.png",
+      "by": [
+        "ObviousAlexC"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/_kitty-the-cat_/Web-Screen.js",
+      "id": "webscreen",
+      "name": "Web Screen",
+      "description": "Extension Web Screen allows an Aftercode project to display text and characters over the entire web page.",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/undefined",
+      "by": [
+        "_kitty-the-cat_"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/DANV/wow-ext.js",
+      "id": "danvWowEconomy",
+      "name": "DANV WOW token",
+      "description": "Tích hợp hệ thống tiền tệ năng lượng WOW của DANVworkshop vào game",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/DANV/wow-ext.png",
+      "by": [
+        "StudioDANV"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/DANV/collab-ext.js",
+      "id": "liveblockscollab",
+      "name": "DANV Collaborative Workspace",
+      "description": "Nền tảng làm việc nhóm và cộng tác theo thời gian thực dành cho dự án.",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/DANV/collab-ext.png",
+      "by": [
+        "StudioDANV"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/cunken/cunken-ext.js",
+      "id": "assetDownloaderTempVars",
+      "name": "Asset Downloader & Temp Vars",
+      "description": "some stuff from cunken idk",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/cunken/cunken-ext.png",
+      "by": [
+        "Cunken"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    },
+    {
+      "slug": "https://aftercode-official.github.io/Aftercode-extensions/DANV/CloudDB.js",
+      "id": "danvCloudDB",
+      "name": "DANV Realtime Cloud Variables",
+      "description": "Cung cấp chức năng biến lưu trữ đám mây cho dự án. Tạo ra các chức năng điểm số, kết nối mọi người với một biến số nhưng mọi người có thể sử dụng.",
+      "image": "https://aftercode-official.github.io/Aftercode-extensions/images/DANV/CloudDB.png",
+      "by": [
+        "StudioDANV"
+      ],
+      "tag": [
+        "aftercode"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/319112398?s=200&v=4"
+    }
+  ]
+}
